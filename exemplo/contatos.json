@@ -1,0 +1,159 @@
+[
+  {
+    "nome": "Marina Duarte",
+    "empresa": "Padaria Trigo Real",
+    "email": "marina@exemplo.com",
+    "telefone": "(11) 98765-4321",
+    "estagio": "proposta",
+    "valor": 12000,
+    "ultimoContato": "2026-12-09",
+    "proximoFollowUp": "2026-12-12",
+    "tags": [
+      "varejo"
+    ],
+    "conversas": [
+      {
+        "data": "2026-12-05",
+        "canal": "telefone",
+        "texto": "Pediu proposta do cardápio digital."
+      },
+      {
+        "data": "2026-12-09",
+        "canal": "e-mail",
+        "texto": "Proposta enviada; aguardando retorno."
+      }
+    ]
+  },
+  {
+    "nome": "Paulo Serra",
+    "empresa": "Oficina Serra",
+    "email": "paulo@exemplo.com",
+    "telefone": "(11) 97654-3210",
+    "estagio": "conversa",
+    "valor": 4500,
+    "ultimoContato": "2026-12-11",
+    "proximoFollowUp": "2026-12-15",
+    "tags": [
+      "serviços"
+    ],
+    "conversas": [
+      {
+        "data": "2026-12-11",
+        "canal": "whatsapp",
+        "texto": "Quer agendamento online na oficina."
+      }
+    ]
+  },
+  {
+    "nome": "Bia Lemos",
+    "empresa": "Floricultura Bia",
+    "email": "bia@exemplo.com",
+    "estagio": "novo",
+    "valor": 1800,
+    "ultimoContato": "2026-12-14",
+    "proximoFollowUp": "2026-12-18",
+    "tags": [
+      "varejo",
+      "indicação"
+    ],
+    "conversas": [
+      {
+        "data": "2026-12-14",
+        "canal": "presencial",
+        "texto": "Indicação da Marina; primeira conversa marcada."
+      }
+    ]
+  },
+  {
+    "nome": "Caio Melo",
+    "empresa": "Melo Contábil",
+    "email": "caio@exemplo.com",
+    "telefone": "(21) 96543-2109",
+    "estagio": "cliente",
+    "valor": 24000,
+    "ultimoContato": "2026-12-08",
+    "proximoFollowUp": "2026-12-20",
+    "tags": [
+      "contrato anual"
+    ],
+    "conversas": [
+      {
+        "data": "2026-11-20",
+        "canal": "reunião",
+        "texto": "Contrato anual assinado."
+      },
+      {
+        "data": "2026-12-08",
+        "canal": "e-mail",
+        "texto": "Pediu relatório de dezembro."
+      }
+    ]
+  },
+  {
+    "nome": "Lia Prado",
+    "empresa": "Studio Lia",
+    "email": "lia@exemplo.com",
+    "estagio": "proposta",
+    "valor": 8600,
+    "ultimoContato": "2026-12-03",
+    "proximoFollowUp": "2026-12-10",
+    "tags": [
+      "design"
+    ],
+    "conversas": [
+      {
+        "data": "2026-12-03",
+        "canal": "videochamada",
+        "texto": "Apresentei a proposta do portfólio."
+      }
+    ]
+  },
+  {
+    "nome": "Theo Ramos",
+    "empresa": "Ramos Bike",
+    "email": "theo@exemplo.com",
+    "estagio": "perdido",
+    "valor": 3000,
+    "ultimoContato": "2026-11-28",
+    "tags": [
+      "varejo"
+    ],
+    "conversas": [
+      {
+        "data": "2026-11-28",
+        "canal": "telefone",
+        "texto": "Fechou com outro fornecedor."
+      }
+    ]
+  },
+  {
+    "nome": "Rafa Nunes",
+    "empresa": "Café Rafa",
+    "email": "rafa@exemplo.com",
+    "telefone": "(31) 95432-1098",
+    "estagio": "conversa",
+    "valor": 6200,
+    "ultimoContato": "2026-12-10",
+    "proximoFollowUp": "2026-12-14",
+    "tags": [
+      "alimentação"
+    ],
+    "conversas": [
+      {
+        "data": "2026-12-10",
+        "canal": "presencial",
+        "texto": "Provou o sistema de comandas."
+      }
+    ]
+  },
+  {
+    "nome": "Marina D.",
+    "empresa": "Padaria Trigo Real",
+    "email": "MARINA@exemplo.com",
+    "estagio": "novo",
+    "tags": [
+      "importado"
+    ],
+    "conversas": []
+  }
+]
