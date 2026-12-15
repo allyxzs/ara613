@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect x="28" y="150" width="184" height="52" rx="12" fill="#4c463c"/>
+  <rect x="28" y="150" width="184" height="52" rx="12" fill="none" stroke="#37322a" stroke-width="5"/>
+  <g transform="rotate(-16 120 130)"><rect x="52" y="58" width="136" height="96" rx="6" fill="#e9e2cb"/></g>
+  <g transform="rotate(14 120 130)"><rect x="52" y="58" width="136" height="96" rx="6" fill="#f1e9d2"/></g>
+  <rect x="48" y="52" width="144" height="104" rx="6" fill="#fffdf2" stroke="#cbbfa0" stroke-width="3"/>
+  <circle cx="82" cy="52" r="11" fill="none" stroke="#9a9a9a" stroke-width="5"/>
+  <circle cx="158" cy="52" r="11" fill="none" stroke="#9a9a9a" stroke-width="5"/>
+  <g stroke="#cbbfa0" stroke-width="3">
+    <line x1="64" y1="96" x2="176" y2="96"/><line x1="64" y1="118" x2="176" y2="118"/>
+    <line x1="64" y1="140" x2="140" y2="140"/>
+  </g>
+  <rect x="64" y="66" width="72" height="16" rx="3" fill="none" stroke="#2e7d5b" stroke-width="3" transform="rotate(-3 100 74)"/>
+  <circle cx="120" cy="176" r="15" fill="#f7f1de" stroke="#37322a" stroke-width="4"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+<rect width="820" height="420" fill="#f4ecd9"/>
+<text x="40" y="48" font-family="Georgia,serif" font-size="26" fill="#33302a">ARA 613 — valor do funil da demo por estágio</text>
+<text x="40" y="76" font-family="Georgia,serif" font-size="15" fill="#6b6250">rolodex em 2026-12-15 · 8 cartões · R$ 33.100,00 em aberto</text>
+<text x="40" y="126" font-family="Georgia,serif" font-size="17" fill="#33302a">novo (2)</text>
+<rect x="200" y="104" width="31.5" height="32" rx="4" fill="#c9a227"/>
+<text x="243.5" y="126" font-family="Georgia,serif" font-size="16" fill="#33302a">R$ 1.800,00</text>
+<text x="40" y="182" font-family="Georgia,serif" font-size="17" fill="#33302a">conversa (2)</text>
+<rect x="200" y="160" width="187.3" height="32" rx="4" fill="#7a9e7e"/>
+<text x="399.3" y="182" font-family="Georgia,serif" font-size="16" fill="#33302a">R$ 10.700,00</text>
+<text x="40" y="238" font-family="Georgia,serif" font-size="17" fill="#33302a">proposta (2)</text>
+<rect x="200" y="216" width="360.5" height="32" rx="4" fill="#2e7d5b"/>
+<text x="572.5" y="238" font-family="Georgia,serif" font-size="16" fill="#33302a">R$ 20.600,00</text>
+<text x="40" y="294" font-family="Georgia,serif" font-size="17" fill="#33302a">cliente (1)</text>
+<rect x="200" y="272" width="420.0" height="32" rx="4" fill="#31556e"/>
+<text x="632.0" y="294" font-family="Georgia,serif" font-size="16" fill="#33302a">R$ 24.000,00</text>
+<text x="40" y="350" font-family="Georgia,serif" font-size="17" fill="#33302a">perdido (1)</text>
+<rect x="200" y="328" width="52.5" height="32" rx="4" fill="#b3543f"/>
+<text x="264.5" y="350" font-family="Georgia,serif" font-size="16" fill="#33302a">R$ 3.000,00</text>
+<text x="40" y="400" font-family="Georgia,serif" font-size="13" fill="#6b6250">Gerado pelo comando grafico do próprio agente — determinístico, offline.</text>
+</svg>
